@@ -1,0 +1,40 @@
+.category-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.category-input {
+  width: 260px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--text-light);
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.25s ease;
+  font-size: 15px;
+}
+
+.category-input:focus {
+  border-color: var(--highlight);
+  box-shadow: 0 0 10px var(--highlight-glow);
+  outline: none;
+}
+
+.category-submit {
+  padding: 10px 18px;
+  background: var(--highlight);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-size: 15px;
+}
+
+.category-submit:hover {
+  box-shadow: 0 0 12px var(--highlight-glow);
+}

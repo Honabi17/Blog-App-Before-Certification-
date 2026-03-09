@@ -1,0 +1,94 @@
+.manage-comments-container {
+  padding: 40px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.manage-comments-title {
+  color: var(--text);
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.manage-comments-back {
+  padding: 10px 18px;
+  background: #6c757d;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  margin-bottom: 20px;
+}
+
+.manage-comments-back:hover {
+  box-shadow: 0 0 12px rgba(108, 117, 125, 0.6);
+  transform: translateY(-2px);
+}
+
+.manage-comment-card {
+  width: 100%;
+  max-width: 600px;
+  background: var(--card-bg);
+  border: 1px solid var(--text-light);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  transition: 0.25s ease;
+}
+
+.manage-comment-card:hover {
+  border-color: var(--highlight);
+  box-shadow: 0 0 14px var(--highlight-glow);
+}
+
+.manage-comment-card p {
+  margin: 6px 0;
+  color: var(--text);
+}
+
+.manage-comment-info {
+  color: var(--text-light);
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+
+.manage-comment-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.manage-comment-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.manage-comment-btn.edit {
+  background: var(--highlight);
+  color: white;
+}
+
+.manage-comment-btn.edit:hover {
+  box-shadow: 0 0 12px var(--highlight-glow);
+}
+
+.manage-comment-btn.delete {
+  background: #d9534f;
+  color: white;
+}
+
+.manage-comment-btn.delete:hover {
+  box-shadow: 0 0 12px rgba(217, 83, 79, 0.6);
+}

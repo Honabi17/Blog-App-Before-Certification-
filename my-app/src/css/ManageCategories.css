@@ -1,0 +1,61 @@
+.manage-categories-container {
+  padding: 40px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.manage-categories-title {
+  color: var(--text);
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-align: center;
+  align-items: center;
+}
+
+.manage-categories-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* Botão CREATE */
+.manage-categories-btn-create {
+  padding: 12px 22px;
+  background: var(--highlight);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-size: 16px;
+}
+
+.manage-categories-btn-create:hover {
+  box-shadow: 0 0 12px var(--highlight-glow);
+  transform: translateY(-2px);
+}
+
+/* Botão CANCEL */
+.manage-categories-btn.cancel {
+  padding: 12px 22px;
+  background: #6c757d;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-size: 16px;
+}
+
+.manage-categories-btn.cancel:hover {
+  box-shadow: 0 0 12px rgba(108, 117, 125, 0.6);
+  transform: translateY(-2px);
+}

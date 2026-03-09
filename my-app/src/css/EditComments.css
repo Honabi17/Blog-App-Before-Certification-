@@ -1,0 +1,72 @@
+.edit-comment-container {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid var(--text-light);
+  border-radius: 10px;
+  background: var(--card-bg);
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  max-width: 600px;
+  width: 100%;
+}
+
+.edit-comment-title {
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+.edit-comment-info {
+  color: var(--text-light);
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+.edit-comment-textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--text-light);
+  background: var(--bg);
+  color: var(--text);
+  resize: vertical;
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+.edit-comment-textarea:focus {
+  border-color: var(--highlight);
+  box-shadow: 0 0 10px var(--highlight-glow);
+  outline: none;
+}
+
+.edit-comment-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-comment-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.edit-comment-btn.save {
+  background: var(--highlight);
+  color: white;
+}
+
+.edit-comment-btn.save:hover {
+  box-shadow: 0 0 12px var(--highlight-glow);
+}
+
+.edit-comment-btn.cancel {
+  background: #6c757d;
+  color: white;
+}
+
+.edit-comment-btn.cancel:hover {
+  box-shadow: 0 0 12px rgba(108,117,125,0.6);
+}

@@ -1,0 +1,102 @@
+.posts-list-container {
+  padding: 40px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.posts-list-title {
+  color: var(--text);
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.posts-list-reload {
+  padding: 10px 18px;
+  background: var(--highlight);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  margin-bottom: 20px;
+}
+
+.posts-list-reload:hover {
+  box-shadow: 0 0 12px var(--highlight-glow);
+  transform: translateY(-2px);
+}
+
+.post-card {
+  width: 100%;
+  max-width: 600px;
+  background: var(--card-bg);
+  border: 1px solid var(--text-light);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  transition: 0.25s ease;
+}
+
+.post-card:hover {
+  border-color: var(--highlight);
+  box-shadow: 0 0 14px var(--highlight-glow);
+}
+
+.post-card h3 {
+  margin-top: 0;
+  color: var(--text);
+}
+
+.post-card p {
+  color: var(--text);
+  margin: 8px 0;
+}
+
+.post-card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.post-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.post-btn.view {
+  background: var(--highlight);
+  color: white;
+}
+
+.post-btn.view:hover {
+  box-shadow: 0 0 12px var(--highlight-glow);
+}
+
+.post-btn.edit {
+  background: #007bff;
+  color: white;
+}
+
+.post-btn.edit:hover {
+  box-shadow: 0 0 12px rgba(0,123,255,0.6);
+}
+
+.post-btn.delete {
+  background: #d9534f;
+  color: white;
+}
+
+.post-btn.delete:hover {
+  box-shadow: 0 0 12px rgba(217,83,79,0.6);
+}

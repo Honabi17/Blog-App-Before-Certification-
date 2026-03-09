@@ -1,0 +1,115 @@
+.post-form-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.post-form-card{
+    width: 700px;
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid var(--text-light);
+    box-shadow: 0 0 14px rgba(0,0,0,0.25);
+    animation: fadeIn 0.4s ease;
+}
+
+.post-form-title{
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--text);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.post-form-label{
+    display: block;
+    margin-bottom: 6px;
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+.post-form-input,
+.post-form-textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--text-light);
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.25s ease;
+    font-size: 16px;
+}
+
+.post-form-categories{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.post-form-category-item{
+    background: var(--bg);
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--text-light);
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.post-form-category-item:hover{
+    border-color: var(--highlight);
+    box-shadow: 0 0 10px var(--highlight-glow);
+}
+
+.post-for-buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.post-form-submit{
+    padding: 14px 20px;
+    background: var(--highlight);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-weight: 600;
+}
+
+.post-form-submit:hover{
+    box-shadow: 0 0 12px var(--highlight-glow);
+}
+
+.post-form-cancel{
+    padding: 14px 20px;
+    background: #d9534f;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-weight: 600;
+}
+
+.post-form-cancel:hover{
+    box-shadow: 0 0 12px rgba(217, 83, 79, 0.6);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

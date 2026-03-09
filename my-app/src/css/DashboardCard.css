@@ -1,0 +1,57 @@
+.dashboard-card{
+  background: var(--card-bg);
+  color: var(--text);
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  transition: all 0.25s ease;
+  cursor: pointer;
+  position: relative;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--highlight);
+  box-shadow: 0 0 12px var(--highlight-glow);
+}
+
+.dashboard-card > div:first-child {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.dashboard-card h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--highlight);
+}
+
+.submenu { 
+ opacity: 0; 
+ pointer-events: none; 
+ transition: opacity 0.25s ease;
+ min-height: 0;
+}
+
+.dashboard-card.open .submenu {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.submenu div {
+  padding: 8px 0;
+  color: var(--text-light);
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.submenu div:hover {
+  color: var(--highlight);
+  font-weight: 600;
+}

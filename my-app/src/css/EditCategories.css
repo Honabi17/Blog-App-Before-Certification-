@@ -1,0 +1,16 @@
+.edit-category-container {
+  padding: 40px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.edit-category-title {
+  color: var(--text);
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-align: center;
+}

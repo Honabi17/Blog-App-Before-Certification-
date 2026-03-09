@@ -1,0 +1,41 @@
+.sidebar {
+    background: var(--sidebar-bg);
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--text);
+    border-right: 1px solid var(--text-light);
+}
+
+.sidebar-btn {
+    background: transparent;
+    color: var(--text-light);
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    border: none;
+    text-align: left;
+}
+
+.sidebar-btn:hover {
+    background: rgba(0,0,0,0.2); 
+    color: var(--text); 
+    border-color: var(--highlight); 
+    box-shadow: 0 0 10px var(--highlight-glow);
+}
+
+.logout {
+    margin-top: auto;
+    background: #b30000;
+    color: white;
+    border-radius: 6px;
+    padding: 12px 15px;
+    transition: 0.2s ease;
+}
+
+.logout:hover {
+    background: #cc0000;
+}

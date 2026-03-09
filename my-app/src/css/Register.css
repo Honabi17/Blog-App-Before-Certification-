@@ -1,0 +1,98 @@
+.auth-container{
+    width:100%;
+    height: 100vh;
+    background: var(--bg-auth);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.auth-box{
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 14px;
+    width: 380px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.25);
+    border: 1px solid var(--text-light);
+    transition: 0.25s ease;
+    animation: fadeIn 0.4s ease;
+}
+
+.auth-box:hover{
+    border-color: var(--highlight);
+    box-shadow: 0 0 12px var(--highlight-glow);
+}
+
+.auth-box h2{
+    margin-bottom: 20px;
+    color: var(--text);
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.auth-box input{
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid var(--text-light);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+.auth-box input:focus{
+    border-color: var(--highlight);
+    box-shadow: 0 0 10px var(--highlight-glow);
+}
+
+.auth-box button{
+    width: 100%;
+    padding: 15px;
+    background: var(--highlight);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.auth-box button:hover{
+    box-shadow: 0 0 12px var(--highlight-glow);
+}
+
+.auth-box button:last-child{
+    background: transparent !important;
+    color: var(--highlight) !important;
+    border: 1px solid var(--highlight) !important;
+    margin-top: 15px;
+}
+
+.auth-box button:last-child:hover{
+    background: var(--highlight) !important;
+    color: white !important;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 480px){
+    .auth-box{
+        width: 100%;
+        padding: 30px;
+    }
+}
